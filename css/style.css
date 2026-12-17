@@ -1248,3 +1248,15 @@ html, body {
     text-align: right;
   }
 }
+
+/* ==================== PARTICIPANTES NO CELULAR (OCULTA COLUNAS) ==================== */
+@media (max-width: 768px) {
+  #page-participantes .data-table th:nth-child(2), /* Telefone */
+  #page-participantes .data-table td:nth-child(2),
+  #page-participantes .data-table th:nth-child(4), /* Valor Esperado */
+  #page-participantes .data-table td:nth-child(4),
+  #page-participantes .data-table th:nth-child(6), /* Data Pagto. */
+  #page-participantes .data-table td:nth-child(6) {
+    display: none;
+  }
+}
