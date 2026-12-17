@@ -7,13 +7,13 @@
 
   // COLE AQUI O MESMO firebaseConfig DO SEU SITE PRINCIPAL (js/storage.js)
   const firebaseConfig = {
-    apiKey: "SUA_API_KEY",
-    authDomain: "SEU_PROJETO.firebaseapp.com",
-    databaseURL: "https://SEU_PROJETO-default-rtdb.firebaseio.com",
-    projectId: "SEU_PROJETO",
-    storageBucket: "SEU_PROJETO.appspot.com",
-    messagingSenderId: "SEU_SENDER_ID",
-    appId: "SEU_APP_ID"
+    apiKey: "AIzaSyB4bwr7n9iKcqGg6DRCPfYiSaokyVc7Cug",
+    authDomain: "bolao-mega-virada-e7e51.firebaseapp.com",
+    databaseURL: "https://bolao-mega-virada-e7e51-default-rtdb.firebaseio.com",
+    projectId: "bolao-mega-virada-e7e51",
+    storageBucket: "bolao-mega-virada-e7e51.firebasestorage.app",
+    messagingSenderId: "847006863811",
+    appId: "1:847006863811:web:e3496b1e4a4bc210786d76"
   };
 
   let state = {
