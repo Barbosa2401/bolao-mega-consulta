@@ -5,7 +5,6 @@
 (() => {
   const DB_NODE = 'bolao_mega_virada/dados_principais';
 
-  // COLE AQUI O MESMO firebaseConfig DO SEU SITE PRINCIPAL (js/storage.js)
   const firebaseConfig = {
     apiKey: "AIzaSyB4bwr7n9iKcqGg6DRCPfYiSaokyVc7Cug",
     authDomain: "bolao-mega-virada-e7e51.firebaseapp.com",
@@ -239,8 +238,8 @@
   }
 
   function initFirebaseReadOnly() {
-    if (typeof firebase === 'undefined' || firebaseConfig.apiKey === 'SUA_API_KEY') {
-      atualizarBadge('⚠️ Configure o Firebase', 'status-pendente');
+    if (typeof firebase === 'undefined') {
+      atualizarBadge('⚠️ Erro ao carregar SDK Firebase', 'status-pendente');
       return;
     }
 
