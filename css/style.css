@@ -1260,3 +1260,108 @@ html, body {
     display: none;
   }
 }
+
+/* ==================== MENU INICIAL EM CARDS (CELULAR) ==================== */
+.mobile-home-menu,
+.mobile-back-btn {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  /* Remove o botão de 3 risquinhos no celular */
+  #openSidebarBtn,
+  .sidebar,
+  .sidebar-overlay {
+    display: none !important;
+  }
+
+  /* Estado inicial no celular: mostra os 3 cards e esconde as abas */
+  body.mobile-menu-open #mobileHomeMenu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 8px;
+  }
+
+  body.mobile-menu-open .page-section {
+    display: none !important;
+  }
+
+  body.mobile-menu-open #mobileBackBtn {
+    display: none !important;
+  }
+
+  /* Quando o usuário clica em uma das 3 opções */
+  body:not(.mobile-menu-open) #mobileHomeMenu {
+    display: none !important;
+  }
+
+  body:not(.mobile-menu-open) #mobileBackBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 12px;
+    padding: 8px 14px;
+    background: #fff;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--text-main);
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+  }
+
+  /* Visual dos 3 botões grandes */
+  .mobile-menu-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 18px 16px;
+    background: #fff;
+    border: 1px solid var(--border-color);
+    border-left: 5px solid var(--gold);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+  }
+
+  .mobile-menu-card:active {
+    transform: scale(0.98);
+  }
+
+  .mobile-menu-icon {
+    font-size: 1.5rem;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: #f3f4f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .mobile-menu-card strong {
+    display: block;
+    font-size: 1.02rem;
+    color: var(--text-main);
+  }
+
+  .mobile-menu-card span:not(.mobile-menu-icon):not(.mobile-menu-arrow) {
+    display: block;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+
+  .mobile-menu-arrow {
+    margin-left: auto;
+    font-size: 1.6rem;
+    color: var(--text-muted);
+    line-height: 1;
+  }
+}

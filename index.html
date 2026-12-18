@@ -63,6 +63,41 @@
         </div>
       </header>
 
+      <!-- Menu em cards (apenas no celular) -->
+      <nav id="mobileHomeMenu" class="mobile-home-menu mobile-only" aria-label="Menu principal">
+        <button type="button" class="mobile-menu-card" data-page="participantes">
+          <span class="mobile-menu-icon">👥</span>
+          <div>
+            <strong>Participantes</strong>
+            <span>Lista e status de pagamento</span>
+          </div>
+          <span class="mobile-menu-arrow">›</span>
+        </button>
+
+        <button type="button" class="mobile-menu-card" data-page="todos-jogos">
+          <span class="mobile-menu-icon">🎟️</span>
+          <div>
+            <strong>Todos os Jogos</strong>
+            <span>Volantes registrados no bolão</span>
+          </div>
+          <span class="mobile-menu-arrow">›</span>
+        </button>
+
+        <button type="button" class="mobile-menu-card" data-page="conferencia">
+          <span class="mobile-menu-icon">✅</span>
+          <div>
+            <strong>Conferência Oficial</strong>
+            <span>Resultado automático da Mega</span>
+          </div>
+          <span class="mobile-menu-arrow">›</span>
+        </button>
+      </nav>
+
+      <!-- Botão Voltar ao Menu (apenas no celular quando uma aba estiver aberta) -->
+      <button type="button" id="mobileBackBtn" class="mobile-back-btn mobile-only">
+        ← Voltar ao menu
+      </button>
+
       <!-- ==================== 1. PARTICIPANTES ==================== -->
       <section id="page-participantes" class="page-section active">
         <div class="card">

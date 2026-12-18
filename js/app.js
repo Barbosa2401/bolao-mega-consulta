@@ -268,9 +268,24 @@
   }
 
   function init() {
-    document.querySelectorAll('.nav-item').forEach(btn => {
-      btn.addEventListener('click', () => navigateTo(btn.dataset.page));
+    document.querySelectorAll('.nav-item, .mobile-menu-card').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.body.classList.remove('mobile-menu-open');
+      navigateTo(btn.dataset.page);
     });
+  });
+
+  document.getElementById('mobileBackBtn')?.addEventListener('click', () => {
+    document.body.classList.add('mobile-menu-open');
+    document.getElementById('pageTitle').textContent = state.config.nomeBolao || 'Mega da Virada';
+    document.getElementById('pageSubtitle').textContent = 'Toque em uma opção abaixo para consultar';
+  });
+
+  if (window.innerWidth <= 768) {
+    document.body.classList.add('mobile-menu-open');
+    document.getElementById('pageTitle').textContent = state.config.nomeBolao || 'Mega da Virada';
+    document.getElementById('pageSubtitle').textContent = 'Toque em uma opção abaixo para consultar';
+  }
 
     document.getElementById('openSidebarBtn')?.addEventListener('click', () => {
       document.getElementById('sidebar').classList.add('open');
